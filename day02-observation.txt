@@ -1,0 +1,12 @@
+DATASET NAME:student marks dataset
+1.NUMBER OF ROWS:30
+2.NUMBER OF COLUMN:6
+3.COLUMN MEANING:
+ NAME:Name of the student
+AGE:Age of the student
+GENDER:Gender of the student
+SUBJECT:Subject studied
+MARKS:Marks obtained
+GRADE:Grade based on marks
+4.SURPRISING THING:
+       Some rows have missing marks or many students having same marks
